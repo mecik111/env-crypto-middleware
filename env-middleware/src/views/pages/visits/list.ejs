@@ -1,0 +1,16 @@
+<h2>Lista rezerwacji</h2>
+
+<ul>
+    <% visits.forEach(v => { %>
+        <li>
+            <strong><%= v.patientName %></strong><br>
+            Telefon: <%= v.pesel %><br>
+            Data: <%= new Date(v.date).toLocaleDateString() %><br>
+            Opis: <%= v.note %>
+
+            <form method="POST" action="/visits/<%= v.id %>/delete">
+                <button type="submit">Usuń</button>
+            </form>
+        </li>
+    <% }) %>
+</ul>

@@ -1,0 +1,14 @@
+<header>
+    <h1>Serwis Rowerowy</h1>
+
+    <% if (session.user) { %>
+        <a href="/visits/new">Nowa rezerwacja</a>
+        <% if (session.user.role === 'doctor') { %>
+            <a href="/visits/list">Lista rezerwacji</a>
+        <% } %>
+        <a href="/auth/logout">Wyloguj się</a>
+    <% } else { %>
+        <a href="/auth/login">Zaloguj się</a>
+        <a href="/auth/register">Zarejestruj się</a>
+    <% } %>
+</header>

@@ -1,0 +1,23 @@
+{
+  "name": "env-middleware",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "key": "node -e \"console.log(require('crypto').randomBytes(32).toString('hex'))\"",
+    "salt": "node -e \"console.log(require('crypto').randomBytes(16).toString('hex'))\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1",
+    "express-session": "^1.19.0",
+    "mongodb": "^7.0.0"
+  }
+}
